@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Web Test">
+    <title>Web Test</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-dark min-vh-100">
+    <main class="container page-container">
+        <header class="page-header">
+            <h1 class="page-title">Web test</h1>
+            <p class="page-subtitle">Part 1</p>
+        </header>
+
+        <!-- Section A: Merge by Code -->
+        <article class="card section-card" id="section-a" data-section="a">
+            <header class="card-header section-header">
+                <span class="badge section-badge">A</span>
+                <div class="section-title-group">
+                    <h2 class="section-title">Merge by Code</h2>
+                    <small class="section-description">รวม entries ที่มี code เดียวกัน</small>
+                </div>
+                <button class="btn config-toggle-btn" type="button" data-bs-toggle="collapse" data-bs-target="#config-a"
+                    aria-label="Config">
+                    <i class="bi bi-gear"></i>
+                </button>
+            </header>
+            <div class="collapse" id="config-a">
+                <div class="card-body config-panel">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label config-label" for="cfg-a-key">Group By</label>
+                            <input type="text" class="form-control form-control-sm" id="cfg-a-key" value="code"
+                                data-config="mergeKey">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label config-label" for="cfg-a-field">Merge Field</label>
+                            <input type="text" class="form-control form-control-sm" id="cfg-a-field" value="tel"
+                                data-config="mergeField">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <label class="form-label input-label" for="input-a">Input</label>
+                <textarea class="form-control input-textarea" id="input-a" rows="5" spellcheck="false"></textarea>
+                <div class="btn-group action-btn-group">
+                    <button class="btn run-btn" type="button" data-action="transform" data-target="a">
+                        <i class="bi bi-play-fill"></i> Run
+                    </button>
+                    <button class="btn sample-btn" type="button" data-action="sample" data-target="a">Sample</button>
+                </div>
+                <section class="output-section">
+                    <label class="form-label output-label">Output</label>
+                    <pre class="output-display" id="output-a"></pre>
+                </section>
+            </div>
+        </article>
+
+        <!-- Section B: Expand Contacts -->
+        <article class="card section-card" id="section-b" data-section="b">
+            <header class="card-header section-header">
+                <span class="badge section-badge">B</span>
+                <div class="section-title-group">
+                    <h2 class="section-title">Expand Contacts</h2>
+                    <small class="section-description">แปลง contact เป็น objects แยก</small>
+                </div>
+                <button class="btn config-toggle-btn" type="button" data-bs-toggle="collapse" data-bs-target="#config-b"
+                    aria-label="Config">
+                    <i class="bi bi-gear"></i>
+                </button>
+            </header>
+            <div class="collapse" id="config-b">
+                <div class="card-body config-panel">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label config-label" for="cfg-b-array">Array Field</label>
+                            <input type="text" class="form-control form-control-sm" id="cfg-b-array" value="contact"
+                                data-config="arrayField">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label config-label" for="cfg-b-inherit">Inherit Fields</label>
+                            <input type="text" class="form-control form-control-sm" id="cfg-b-inherit"
+                                value="customer, address" data-config="inheritFields">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <label class="form-label input-label" for="input-b">Input</label>
+                <textarea class="form-control input-textarea" id="input-b" rows="5" spellcheck="false"></textarea>
+                <div class="btn-group action-btn-group">
+                    <button class="btn run-btn" type="button" data-action="transform" data-target="b">
+                        <i class="bi bi-play-fill"></i> Run
+                    </button>
+                    <button class="btn sample-btn" type="button" data-action="sample" data-target="b">Sample</button>
+                </div>
+                <section class="output-section">
+                    <label class="form-label output-label">Output</label>
+                    <pre class="output-display" id="output-b"></pre>
+                </section>
+            </div>
+        </article>
+
+        <!-- Section C: Filter & Sort -->
+        <article class="card section-card" id="section-c" data-section="c">
+            <header class="card-header section-header">
+                <span class="badge section-badge">C</span>
+                <div class="section-title-group">
+                    <h2 class="section-title">Filter & Sort</h2>
+                    <small class="section-description">กรองอายุ 10-29 เรียงจากน้อยไปมาก</small>
+                </div>
+                <button class="btn config-toggle-btn" type="button" data-bs-toggle="collapse" data-bs-target="#config-c"
+                    aria-label="Config">
+                    <i class="bi bi-gear"></i>
+                </button>
+            </header>
+            <div class="collapse" id="config-c">
+                <div class="card-body config-panel">
+                    <div class="row g-3">
+                        <div class="col-6 col-md-2">
+                            <label class="form-label config-label" for="cfg-c-min">Min Age</label>
+                            <input type="number" class="form-control form-control-sm" id="cfg-c-min"
+                                placeholder="ไม่จำกัด" data-config="minAge">
+                        </div>
+                        <div class="col-6 col-md-2">
+                            <label class="form-label config-label" for="cfg-c-max">Max Age</label>
+                            <input type="number" class="form-control form-control-sm" id="cfg-c-max" value="30"
+                                data-config="maxAge">
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <label class="form-label config-label" for="cfg-c-exclude">Exclude</label>
+                            <input type="text" class="form-control form-control-sm" id="cfg-c-exclude" value="11, 20"
+                                data-config="excludeAges">
+                        </div>
+                        <div class="col-6 col-md-2">
+                            <label class="form-label config-label" for="cfg-c-sort">Sort</label>
+                            <select class="form-select form-select-sm" id="cfg-c-sort" data-config="sortOrder">
+                                <option value="asc">Ascending</option>
+                                <option value="desc">Descending</option>
+                            </select>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <label class="form-label config-label" for="cfg-c-out">Output Field</label>
+                            <input type="text" class="form-control form-control-sm" id="cfg-c-out" value="name"
+                                data-config="outputField">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <label class="form-label input-label" for="input-c">Input</label>
+                <textarea class="form-control input-textarea" id="input-c" rows="5" spellcheck="false"></textarea>
+                <div class="btn-group action-btn-group">
+                    <button class="btn run-btn" type="button" data-action="transform" data-target="c">
+                        <i class="bi bi-play-fill"></i> Run
+                    </button>
+                    <button class="btn sample-btn" type="button" data-action="sample" data-target="c">Sample</button>
+                </div>
+                <section class="output-section">
+                    <label class="form-label output-label">Output</label>
+                    <pre class="output-display" id="output-c"></pre>
+                </section>
+            </div>
+        </article>
+
+        <!-- Section D: Bullet List -->
+        <article class="card section-card" id="section-d" data-section="d">
+            <header class="card-header section-header">
+                <span class="badge section-badge">D</span>
+                <div class="section-title-group">
+                    <h2 class="section-title">Bullet List</h2>
+                    <small class="section-description">สร้าง list จากผลลัพธ์ใน C</small>
+                </div>
+                <button class="btn config-toggle-btn" type="button" data-bs-toggle="collapse" data-bs-target="#config-d"
+                    aria-label="Config">
+                    <i class="bi bi-gear"></i>
+                </button>
+            </header>
+            <div class="collapse" id="config-d">
+                <div class="card-body config-panel">
+                    <label class="form-label config-label" for="cfg-d-tpl">Template</label>
+                    <input type="text" class="form-control form-control-sm" id="cfg-d-tpl"
+                        value="This is {name}, It correctly outputs from question C." data-config="template">
+                    <small class="template-hint">ใช้ {name} เป็น placeholder</small>
+                </div>
+            </div>
+            <div class="card-body">
+                <label class="form-label input-label" for="input-d">Names</label>
+                <div class="input-group mb-3">
+                    <input type="text" class="form-control" id="input-d" placeholder="Alex, Jane, Mike">
+                    <button class="btn use-result-btn" type="button" data-action="use-c">Use C</button>
+                </div>
+                <button class="btn run-btn" type="button" data-action="bullet">
+                    <i class="bi bi-list-ul"></i> Generate
+                </button>
+                <section class="output-section">
+                    <label class="form-label output-label">Output</label>
+                    <ul class="output-list" id="output-d"></ul>
+                </section>
+            </div>
+        </article>
+    </main>
+
+    <aside class="toast-wrapper">
+        <div class="toast" id="toast" role="alert" aria-live="polite">
+            <div class="toast-body" id="toast-body"></div>
+        </div>
+    </aside>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="src/main.js"></script>
+</body>
+
+</html>

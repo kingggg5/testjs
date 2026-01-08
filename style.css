@@ -1,0 +1,189 @@
+/* ===========================================
+   MAIN STYLES - Clean Code Architecture Demo
+   =========================================== */
+
+/* ---------- Page Layout ---------- */
+.page-container {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+/* ---------- Header Section ---------- */
+.page-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.page-title {
+    font-weight: bold;
+    color: var(--bs-primary);
+}
+
+.page-subtitle {
+    color: var(--bs-secondary);
+}
+
+/* ---------- Section Card ---------- */
+.section-card {
+    background-color: var(--bs-dark);
+    border-color: var(--bs-secondary);
+    margin-bottom: 1.5rem;
+}
+
+/* ---------- Section Header ---------- */
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.section-badge {
+    font-size: 1.25rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    background-color: var(--bs-primary);
+}
+
+.section-title-group {
+    flex-grow: 1;
+}
+
+.section-title {
+    font-size: 1.25rem;
+    margin-bottom: 0;
+}
+
+.section-description {
+    color: var(--bs-secondary);
+    font-size: 0.875rem;
+}
+
+.config-toggle-btn {
+    padding: 0.25rem 0.5rem;
+    border-color: var(--bs-secondary);
+    color: var(--bs-secondary);
+}
+
+.config-toggle-btn:hover {
+    background-color: var(--bs-secondary);
+    color: var(--bs-dark);
+}
+
+/* ---------- Config Panel ---------- */
+.config-panel {
+    border-bottom: 1px solid var(--bs-secondary);
+    background-color: rgba(0, 0, 0, 0.25);
+    padding: 1rem;
+}
+
+.config-label {
+    font-size: 0.875rem;
+    margin-bottom: 0.25rem;
+}
+
+/* ---------- Input Section ---------- */
+.input-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--bs-secondary);
+    letter-spacing: 0.05em;
+}
+
+.input-textarea {
+    font-family: monospace;
+    margin-bottom: 1rem;
+}
+
+/* ---------- Action Buttons ---------- */
+.action-btn-group {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.run-btn {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+    color: white;
+}
+
+.run-btn:hover {
+    background-color: var(--bs-primary);
+    filter: brightness(1.1);
+}
+
+.sample-btn {
+    border-color: var(--bs-secondary);
+    color: var(--bs-secondary);
+}
+
+.sample-btn:hover {
+    background-color: var(--bs-secondary);
+    color: var(--bs-dark);
+}
+
+/* ---------- Output Section ---------- */
+.output-section {
+    margin-top: 1rem;
+}
+
+.output-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--bs-success);
+    letter-spacing: 0.05em;
+}
+
+.output-display {
+    background-color: #000;
+    padding: 1rem;
+    border-radius: 0.375rem;
+    color: var(--bs-light);
+    margin-bottom: 0;
+    font-family: monospace;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.output-list {
+    background-color: #000;
+    border-radius: 0.375rem;
+    margin-bottom: 0;
+    list-style: none;
+    padding: 0;
+}
+
+.output-list-item {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--bs-secondary);
+    color: var(--bs-light);
+}
+
+.output-list-item:last-child {
+    border-bottom: none;
+}
+
+/* ---------- Toast Notification ---------- */
+.toast-wrapper {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    padding: 1rem;
+    z-index: 1050;
+}
+
+/* ---------- Template Input (Section D) ---------- */
+.template-hint {
+    font-size: 0.75rem;
+    color: var(--bs-secondary);
+    margin-top: 0.25rem;
+}
+
+.use-result-btn {
+    border-color: var(--bs-secondary);
+    color: var(--bs-secondary);
+}
+
+.use-result-btn:hover {
+    background-color: var(--bs-secondary);
+    color: var(--bs-dark);
+}
