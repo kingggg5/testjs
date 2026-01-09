@@ -1,6 +1,6 @@
 # TestJS - Data Transformation Tool
 
-ระบบแปลงข้อมูล JSON แบบ Interactive ที่พัฒนาด้วยหลักการ **Clean Architecture** รองรับการ transform ข้อมูลหลายรูปแบบพร้อม UI ที่ใช้งานง่าย
+ระบบแปลงข้อมูล JSON แบบ Interactive ที่พัฒนาด้วยหลักการ รองรับการ transform ข้อมูลหลายรูปแบบพร้อม UI ที่ใช้งานง่าย
 
 ## ✨ Features
 
@@ -11,7 +11,7 @@
 
 ## 🏗️ Architecture
 
-โปรเจคนี้ใช้ **Clean Architecture** แบ่งโครงสร้างเป็น 4 layers:
+โปรเจคนี้ แบ่งโครงสร้างเป็น 4 layers:
 
 ```
 src/
